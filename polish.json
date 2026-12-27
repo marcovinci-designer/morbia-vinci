@@ -1,0 +1,18 @@
+{
+  "Mivolqa-Black": [
+    "Oslash",
+    "germandbls"
+  ],
+  "Mivolqa-Light": [
+    "cent"
+  ],
+  "Mivolqa-Medium": [
+    "f_f_i",
+    "f_i",
+    "f_l"
+  ],
+  "Mivolqa-Regular": [
+    "f_f_i",
+    "f_i"
+  ]
+}
