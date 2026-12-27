@@ -109,6 +109,9 @@ def build(src):
   ttfautohint(in_file=str(raw),out_file=str(hinted),no_info=True,default_script='latn')
   f=TTFont(hinted,recalcTimestamp=False);fix_hinted_font(f)
   f['head'].created=f['head'].modified=int(os.environ['SOURCE_DATE_EPOCH'])+2082844800
+  for idx in (1,2,4,16,17):
+   value=f['name'].getDebugName(idx)
+   if value:f['name'].setName(value,idx,3,1,0x410)
   target=Path('fonts')/n.lower();target.mkdir(parents=True,exist_ok=True)
   f.save(target/(src.stem+'.ttf'))
   print(src.stem,flush=True)

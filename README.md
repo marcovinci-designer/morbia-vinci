@@ -1,14 +1,15 @@
-# Mivolqa
+# Morbia Vinci
 
-Mivolqa is a typeface by Marco Vinci. A display family for short wordmarks and packaging. Soft joins meet tilted almond-shaped counters. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
+Morbia Vinci is a typeface by Marco Vinci. A display family for short wordmarks and packaging. Soft joins meet tilted almond-shaped counters. It supports the Google Fonts Latin Core character set, including combining accents and language-specific punctuation.
 
-[Marco Vinci](https://marcovinci.net) · Version 1.000 · SIL Open Font License 1.1
+[Marco Vinci](https://marcovinci.net) · Version 1.002 · SIL Open Font License 1.1
 
-![Mivolqa specimen](fonts/mivolqa/article/specimen.svg)
+![Morbia Vinci specimen](fonts/morbiavinci/article/specimen.svg)
+
 
 ## Using the family
 
-The [TrueType files](fonts/mivolqa) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
+The [TrueType files](fonts/morbiavinci) install individually. Remove earlier development builds before installing an update. Open [the specimen](Specimen.pdf) for a complete Regular glyph chart and weight comparisons. Download this repository and open web/index.html locally to test the WOFF2 fonts.
 
 The 5 static styles are Black, Bold, Light, Medium, Regular.
 
@@ -38,14 +39,14 @@ The build uses fontmake and the pathops backend, adjusts outlines and metrics, a
 See [qa/REPORT.md](qa/REPORT.md). To repeat the full local profiles, use a separate environment with FontBakery 1.1.0 and the Fontspector 1.9.3 executable on PATH.
 
 ```sh
-fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/mivolqa/*.ttf
-fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/mivolqa/*.ttf
+fontbakery check-googlefonts --skip-network --json qa/fontbakery.json fonts/morbiavinci/*.ttf
+fontspector -p googlefonts --skip-network --json qa/fontspector.json fonts/morbiavinci/*.ttf
 ```
 
 Before submitting upstream, repeat both checks with network access. The descriptive text for the repository is kept at the root. The Google Fonts family folder contains the article and specimen. These files are a submission candidate. Google Fonts has not reviewed or accepted this release.
 
 ## License
 
-Copyright 2026 The Mivolqa Project Authors (https://marcovinci.net)
+Copyright 2026 The Morbia Vinci Project Authors (https://marcovinci.net)
 
 The font software is distributed under the [SIL Open Font License 1.1](OFL.txt). Include the license when redistributing the font software.

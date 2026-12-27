@@ -1,11 +1,11 @@
-# Mivolqa quality review
+# Morbia Vinci quality review
 
-Static version 1.000 · 5 styles · 27 December 2026
+Static version 1.002 · 5 styles · 27 December 2026
 
 | Google Fonts profile | PASS | WARN | INFO | SKIP | FAIL | ERROR | FATAL |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | FontBakery 1.1.0 | 542 | 21 | 31 | 518 | 0 | 0 | 0 |
-| Fontspector 1.9.3 | 497 | 40 | 61 | 309 | 0 | 0 | 0 |
+| Fontspector 1.9.3 | 501 | 40 | 61 | 305 | 0 | 0 | 0 |
 
 Counts represent individual check results. Both runs used --skip-network on the entire static family. Inapplicable and network-dependent checks are recorded as skipped, including checks dependent on downstream metadata. Upstream acceptance and trademark availability are separate matters.
 

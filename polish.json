@@ -1,17 +1,17 @@
 {
-  "Mivolqa-Black": [
+  "MorbiaVinci-Black": [
     "Oslash",
     "germandbls"
   ],
-  "Mivolqa-Light": [
+  "MorbiaVinci-Light": [
     "cent"
   ],
-  "Mivolqa-Medium": [
+  "MorbiaVinci-Medium": [
     "f_f_i",
     "f_i",
     "f_l"
   ],
-  "Mivolqa-Regular": [
+  "MorbiaVinci-Regular": [
     "f_f_i",
     "f_i"
   ]

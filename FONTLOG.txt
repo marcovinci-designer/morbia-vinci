@@ -1,6 +1,12 @@
-FONTLOG for Mivolqa
+FONTLOG for Morbia Vinci
 Designed by Marco Vinci
 https://marcovinci.net
+
+2026-12-27 • 1.002
+Unified the family name as Morbia Vinci. Redrew grave, acute and double acute accents in all five weights.
+
+2026-12-27 • 1.001
+Redrawn descenders, crossbar and accented forms.
 
 2026-12-27  Version 1.000
 - First candidate release under the SIL Open Font License 1.1.
